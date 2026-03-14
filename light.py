@@ -22,10 +22,10 @@ async def async_setup_entry(
 class PaulmannLight(Paulmann, LightEntity):
     _attr_max_color_temp_kelvin = 6500
     _attr_min_color_temp_kelvin = 2700
-    _attr_supported_color_modes = [
-        ColorMode.BRIGHTNESS,
+    _attr_color_mode = ColorMode.COLOR_TEMP
+    _attr_supported_color_modes = {
         ColorMode.COLOR_TEMP
-    ]
+    }
 
     _state = None
 
